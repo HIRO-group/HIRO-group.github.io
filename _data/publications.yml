@@ -62,9 +62,25 @@
 #
 # =============================================================================
 
- - title: "BBoE: Leveraging Bundle of Edges for
-Kinodynamic Bidirectional Motion Planning"
+ - title: "How Should a Robot Hesitate? Communicating Uncertainty Through Manipulator Motion"
    authors: Srikrishna Bangalore Raghu
+   year: 2027
+   venue: ACM/IEEE International Conference on Human Robot Interaction (HRI' 27) Pioneers
+   subteams: [social intelligence, srikrishna, workshop]
+   where: Santa Clara, California, USA, March 8-12
+   pdf: "2027_BangaloreRaghu_HRI_Pioneers"
+
+ - title: "What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators"
+   authors: Srikrishna Bangalore Raghu, Anna Soukhovei, Divya Sai Sindhuja Vankineni, Alessandro Roncone
+   year: 2027
+   url: https://brsrikrishna.github.io/HRI2027/
+   venue: ACM/IEEE International Conference on Human Robot Interaction (HRI' 27)
+   subteams: [social intelligence, srikrishna, conference]
+   where: Santa Clara, California, USA, March 8-12
+   pdf: "2027_BangaloreRaghu_HRI"
+
+ - title: "BBoE: Leveraging Bundle of Edges for Kinodynamic Bidirectional Motion Planning"
+   authors: Srikrishna Bangalore Raghu, Alessandro Roncone
    year: 2026
    url: https://brsrikrishna.github.io/BBoE_RAL/
    venue: Robotics and Automation Letters (RA-L)
